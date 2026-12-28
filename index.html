@@ -413,7 +413,7 @@ function topView(){
       if(bk && bk.items.length){
         h+='<div style="margin-top:10px;padding-top:10px;border-top:1px solid var(--line)"><div class="small" style="margin-bottom:6px">MCQs من كتاب الدكتور (صفحة '+bk.page+')</div>';
         bk.items.slice(0,3).forEach((m,mi)=>{
-          h+='<div style="margin-bottom:10px"><div style="font-weight:500">'+(mi+1)+'. '+esc(m.q)+'</div>'+'<div class="small" style="margin:4px 0">'+m.o.map((o,oi)=>String.fromCharCode(65+oi)+'. '+esc(o)).join('<br>')+'</div>'+(m.tags||[]).map(x=>'<span class="chip fin">'+esc(x)+'</span>').join('')+(m.dept?'<span class="chip">dept book</span>':'')+'<div><button class="btn" data-a style="margin-top:5px;padding:5px 10px;font-size:13px">الإجابة</button>'<div class="wa" hidden style="margin-top:6px"><strong>'+String.fromCharCode(65+m.a)+'. '+esc(m.o[m.a])+'</strong></div></div></div>';
+          h+='<div style="margin-bottom:10px"><div style="font-weight:500">'+(mi+1)+'. '+esc(m.q)+'</div>'+'<div class="small" style="margin:4px 0">'+m.o.map((o,oi)=>String.fromCharCode(65+oi)+'. '+esc(o)).join('<br>')+'</div>'+(m.tags||[]).map(x=>'<span class="chip fin">'+esc(x)+'</span>').join('')+(m.dept?'<span class="chip">dept book</span>':'')+'<div><button class="btn" data-a style="margin-top:5px;padding:5px 10px;font-size:13px">الإجابة</button>'+'<div class="wa" hidden style="margin-top:6px"><strong>'+String.fromCharCode(65+m.a)+'. '+esc(m.o[m.a])+'</strong></div></div></div>';
         });
         if(bk.items.length>3) h+='<div class="small">و'+(bk.items.length-3)+' كمان في نفس الصفحة</div>';
         h+='</div>';
