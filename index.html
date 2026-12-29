@@ -361,7 +361,7 @@ function paintWTopic(part,idx){
   const box=document.getElementById('wqs');
   t.qs.forEach((q,i)=>{
     const d=document.createElement('div'); d.className='wcard';
-    const chips=(q.imp?'<span class="chip" style="background:var(--bad-soft);color:var(--bad)">'+esc(q.imp)+'</span>':'')+(q.blue?'<span class="chip blue">blue · coordinator</span>':'')+(q.f61?'<span class="chip fin">Final 61</span>':'')+(q.lw?'<span class="chip lw">جت الأسبوع اللي فات</span>':'');
+    const chips=(q.imp?'<span class="chip" style="background:var(--bad-soft);color:var(--bad)">'+esc(q.imp)+'</span>':'')+(q.blue?'<span class="chip blue">blue · coordinator</span>':'')+(q.f61?'<span class="chip fin">Final 61</span>':'')+(q.lw?'<span class="chip lw">المنسق: امتحان الأسبوع اللي فات</span>':'');
     d.innerHTML='<div class="row" style="justify-content:space-between"><span class="small">'+(i+1)+' / '+t.qs.length+'</span><span>'+chips+'</span></div>'
       +'<div class="wq" style="margin-top:6px">'+esc(q.q)+'</div>'
       +'<div class="row" style="margin-top:9px"><button class="btn" data-r>Show model answer</button></div>'
@@ -426,7 +426,7 @@ function topView(){
       if(stl) h+='<div class="small" style="direction:rtl;text-align:right;margin:6px 0 4px;background:#eef4f1;border-right:3px solid #0b5f52;border-radius:6px;padding:6px 8px;color:#17453c">'+esc(stl)+'</div>';
       h+='<ol class="clean" style="margin-top:6px">';
       items.forEach(q=>{
-        h+='<li style="margin-bottom:8px"><div>'+esc(q.q)+'</div>'+(q.imp?'<span class="chip" style="background:var(--bad-soft);color:var(--bad)">'+esc(q.imp)+'</span> ':'')+(q.blue?'<span class="chip blue">blue</span>':'')+(q.lw?'<span class="chip lw">جت الأسبوع اللي فات</span>':'')
+        h+='<li style="margin-bottom:8px"><div>'+esc(q.q)+'</div>'+(q.imp?'<span class="chip" style="background:var(--bad-soft);color:var(--bad)">'+esc(q.imp)+'</span> ':'')+(q.blue?'<span class="chip blue">blue</span>':'')+(q.lw?'<span class="chip lw">المنسق: امتحان الأسبوع اللي فات</span>':'')
           +'<div><button class="btn" data-a style="margin-top:5px;padding:5px 10px;font-size:13px">الإجابة</button><div class="wa" hidden style="margin-top:6px">'+esc(q.a)+'</div></div></li>';
       });
       h+='</ol>';
